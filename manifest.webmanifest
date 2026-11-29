@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "MaT+ Math Studio",
+  "short_name": "MaT+",
+  "description": "An offline-first space for calculations, graphs and geometry.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "./matplus-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./matplus-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
